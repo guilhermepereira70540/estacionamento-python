@@ -251,3 +251,5 @@ print(patio.ocupacao())
 #2/2 vagas ocupadas
 #saida AAA1A11: R$ 20,00
 #1/2 vagas ocupadas
+
+##.
