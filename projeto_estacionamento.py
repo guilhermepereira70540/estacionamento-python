@@ -253,3 +253,5 @@ print(patio.ocupacao())
 #1/2 vagas ocupadas
 
 ##.
+
+#este comentário simula uma mudança
