@@ -1,0 +1,22 @@
+# Dependências e ambientes virtuais
+venv/
+.venv/
+env/
+pip-wheel-metadata/
+
+# Arquivos compilados e cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Variáveis de ambiente e segredos
+.env
+.env.local
+#config.local.json
+
+# Arquivos gerados pelo sistema operacional e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
