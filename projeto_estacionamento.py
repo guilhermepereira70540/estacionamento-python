@@ -255,3 +255,4 @@ print(patio.ocupacao())
 ##.
 #simulando mudança
 
+#simula mudança
