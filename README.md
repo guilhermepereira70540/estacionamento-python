@@ -1,11 +1,15 @@
-# Sistema de Controle e Tarifação de Estacionamento
+# Sistema de Cálculo de Tarifas de Estacionamento
 
-Sistema desenvolvido em Python utilizando Programação Orientada a Objetos (POO) para gerenciar a entrada, saída, cálculo de tarifas e emissão de relatórios de veículos em um estacionamento.
+Aplicação em Python orientada a objetos para gerenciar e calcular tarifas de permanência de diferentes tipos de veículos em um estacionamento, aplicando regras específicas para Carro, Moto, Van, Caminhao e CarroEletrico.
 
-## Funcionalidades
+## Instalação
 
-- **Gestão de Categorias:** Suporte a diferentes tipos de veículos (`Carro`, `Moto`, `Caminhão`, `Carro Elétrico` e `Van`) com regras próprias de cobrança.
-- **Cálculo Dinâmico de Tarifas:** Cobrança baseada no tempo de permanência e características específicas de cada categoria (como isenções ou adicionais por porte).
-- **Filtragem de Registros:** Consulta rápida de veículos estacionados por tipo ou status.
-- **Relatórios Operacionais:** Resumo financeiro e quantitativo de movimentação do pátio.
+Clone o repositório com `git clone https://github.com/guilhermepereira70540/estacionamento-python.git`, acesse o diretório com `cd estacionamento-python` e certifique-se de ter o Python 3.10 ou superior instalado.
 
+## Uso
+
+Execute o programa principal pelo terminal com `python main.py` ou importe as classes diretamente no código instanciando, por exemplo, `carro = Carro(placa="ABC-1234", horas=3)` e chamando `carro.calcular_tarifa()`.
+
+## Licença
+
+Este projeto está distribuído sob a licença MIT.
